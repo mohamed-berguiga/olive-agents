@@ -1,6 +1,5 @@
 # Smart irrigation: a streaming pipeline with an LLM agent
 
-Big Data II · Mini-project · Pair: _______ / _______
 
 ## 1 · Architecture
 
